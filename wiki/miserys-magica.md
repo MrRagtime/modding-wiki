@@ -10,7 +10,7 @@
       <tr><td>Year:</td><td>2026</td></tr>
       <tr><td>Platform:</td><td>Windows, Linux, & Mac</td></tr>
       <tr><td>Status:</td><td><p style="color:#B00000;">Active</p></td></tr>
-      <tr><td>Info:</td><td><a href="https://sites.google.com/view/projectemissaryplus/ProjectEmissaryPlus/CaveStory/tools/miserys-magica/">Official Website</a></td></tr>
+      <tr><td>Info:</td><td><a href="https://thesubspaceteam.github.io/miserys-magica.html">Official Website</a></td></tr>
     </tbody>
   </table>
 </fieldset>
